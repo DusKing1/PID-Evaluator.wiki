@@ -12,7 +12,11 @@ On the other hand, due to the statistically uniform distribution of the phase of
 
 ![](https://github.com/DusKing1/PID-Evaluator/blob/master/imag/The%20effect%20of%20N%20to%20the%20FFT%20result.png)
 
-And on real-world signal (3215hz on BMI270 maximum FIFO mode, throttle stays on 99%):
+Let's take a look at a real-world signal piece (3215hz on BMI270 maximum FIFO mode, throttle stays on 99%):
+
+![](https://github.com/DusKing1/PID-Evaluator/blob/master/imag/The%20real-world%20signal.png)
+
+The FFT result:
 
 ![](https://github.com/DusKing1/PID-Evaluator/blob/master/imag/N%20effect%20on%20real%20data.png)
 
