@@ -2,7 +2,7 @@ _Why use PSD spectrogram to replace the FFT spectrogram?_ I guess this is a prob
 
 In this Wiki, I will show you why I think PSD should be used as the GOLDEN standard for spectrum analysis.
 
-## What's the wrong with the FFT spectrum?
+## What's wrong with the FFT spectrum?
 
 In control theory, we only care about the amplitude and phase of the signal. There's nothing wrong with it since the control theory only cares about those two components.
 
@@ -10,7 +10,13 @@ While it's convenient and straightforward, the FFT amplitude is almost never use
 
 On the other hand, due to the statistically uniform distribution of the phase of random noise, when more time points are collected, the amplitude of random noise will be lower and lower.
 
-## OK, so let's turn to the power spectrum (autopower)?
+![](https://github.com/DusKing1/PID-Evaluator/blob/master/imag/The%20effect%20of%20N%20to%20the%20FFT%20result.png)
+
+And on real-world signal (3215hz on BMI270 maximum FIFO mode, throttle stays on 99%):
+
+![](https://github.com/DusKing1/PID-Evaluator/blob/master/imag/N%20effect%20on%20real%20data.png)
+
+## OK, so let's turn to the power spectrum (auto-power)?
 
 Alas, that's another bad option.
 
@@ -18,15 +24,19 @@ The power spectrum can show us the power of the signal at various frequency comp
 
 Frequency precision = Sampling frequency / Number of time points
 
-So for an example, if we intercept 512 points of data and 1024 points of data from the 3.2Khz sampling rate data of BMI270 sensor, the frequency precision is (3205/512)hz and (3205/1024)hz
+So for example, if we intercept 512 points of data and 1024 points of data from the 3.2Khz sampling rate data of BMI270 sensor, the frequency precision is (3205/512)Hz and (3205/1024)Hz.
 
-Here's a picture shows how the frequency resolution changes the result of autopower:
+Here's a picture that shows how the frequency resolution changes the result of auto-power:
 
-And in real world signal (3215hz on BMI270 maximum FIFO mode, throttle stays on 99%):
+![](https://github.com/DusKing1/PID-Evaluator/blob/master/imag/bad%20about%20PS.png)
+
+And in real-world signal:
+
+![](https://github.com/DusKing1/PID-Evaluator/blob/master/imag/PS%20vs%20PSD.png)
 
 ## Power Spectral Density
 
 PSD normalizes the result under different frequency resolutions, eliminates the influence of resolution.
 
-This makes the spectrum data comparable between different different sampling rate, even between different gyroscopes, e.g. BMI270@3.2k VS MPU6000@8k
+This makes the spectrum data comparable between different sampling rate, even between different gyroscopes, e.g. BMI270@3K2 VS MPU6000@8k
 
