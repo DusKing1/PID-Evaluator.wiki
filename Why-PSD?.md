@@ -1,4 +1,4 @@
-_Why use PSD spectrogram to replace the FFT spectrogram?_ I guess this is a problem that many users will have. 
+_Why use PSD spectrogram to replace the FFT spectrogram?_ I guess this is a question that many users will have. 
 
 In this Wiki, I will show you why I think PSD should be used as the GOLDEN standard for spectrum analysis.
 
