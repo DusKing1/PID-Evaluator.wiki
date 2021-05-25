@@ -44,3 +44,7 @@ PSD normalizes the result under different frequency resolutions, eliminates the 
 
 This makes the spectrum data comparable between different sampling rate, even between different gyroscopes, e.g. BMI270@3K2 VS MPU6000@8k
 
+### Reference
+
+http://www.dspguide.com/ch2/2.htm
+
