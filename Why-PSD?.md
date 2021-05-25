@@ -8,7 +8,7 @@ In control theory, we only care about the amplitude and phase of the signal. The
 
 While it's convenient and straightforward, the FFT amplitude is almost never used in the statistics of signals. This is because it doesn't fit well with the physics of how signals operate. In most cases, the important parameter is not the amplitude, but the power. For example, when random noise signals combine in an electronic circuit, the resultant noise is equal to the combined power of the individual signals, not their combined amplitude.
 
-On the other hand, due to the statistically uniform distribution of the phase of random noise, when more time points are collected, the amplitude of random noise will be lower and lower.
+On the other hand, due to the statistically uniform distribution of the phase of random noise, as with more samples being collected, the amplitude of random noise will be lower and lower.
 
 ![](https://github.com/DusKing1/PID-Evaluator/blob/master/imag/The%20effect%20of%20N%20to%20the%20FFT%20result.png)
 
