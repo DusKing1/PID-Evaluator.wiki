@@ -16,6 +16,7 @@ It's basically Brian's "basement flight". You have to:
 - Turn off I-term relax
 - Turn off D_Min
 - Turn off Anti-gravity
+
 In all words, you'd better to turn off all the parameters that can dynamically change the PID coefficients.
 
 After that, switch to Angle mode, arm your quads, and hover:
