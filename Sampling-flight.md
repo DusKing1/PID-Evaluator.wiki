@@ -25,3 +25,13 @@ After that, switch to Angle mode, arm your quads, and hover:
 - fly around 30s and land
 
 Then you finish the baseline flight!
+
+## Throttle sweep flight
+
+Throttle sweep flight is a little bit of dangerous, do at your own risks!
+- Keep your normal filter settings
+- Do a throttle sweep from 0% to 100% in around 10 secs
+- Then do a flip pitch/roll
+- Land
+
+Then you finish the throttle sweep flight!
