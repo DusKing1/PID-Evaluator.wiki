@@ -2,6 +2,8 @@
 
 ## BBM website release notes
 
+[Oct 2021](https://github.com/DusKing1/PID-Evaluator/wiki/Oct-2021-Release-Notes)
+
 ## For beginners
 
 [Sampling flight](https://github.com/DusKing1/PID-Evaluator/wiki/What-is-the-right-way-to-raise-issue-here%3F)
